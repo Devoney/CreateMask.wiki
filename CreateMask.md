@@ -1,0 +1,1 @@
+This project has been created to be able to create an accurate mask for any DLP 3D UV resin printer. It was tested on a Wanhao Duplicator D7 and the results are reproducibly accurate. When you finally have created the mask, it is easy to calculate the exposure time you should use for printing.
